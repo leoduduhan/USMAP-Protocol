@@ -1,0 +1,7 @@
+{
+  "name": "usmap-protocol",
+  "version": "1.0.0",
+  "description": "Universal Stealth Multi-Agent Protocol (USMAP) - 高紀律、零干擾的多代理協作協議",
+  "author": "Leo dudu & NewJeans Orchestrator",
+  "tags": ["orchestration", "multi-agent", "stealth", "protocol"]
+}
