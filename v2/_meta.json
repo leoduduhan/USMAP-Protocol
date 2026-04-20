@@ -1,0 +1,13 @@
+{
+  "name": "usmap-protocol",
+  "version": "2.0.0",
+  "description": "Universal Stealth Multi-Agent Protocol (USMAP) v2.0 - NewJeans Orchestration Edition",
+  "author": "Leo dudu & NewJeans Orchestrator",
+  "tags": [
+    "orchestration",
+    "multi-agent",
+    "stealth",
+    "protocol",
+    "newjeans"
+  ]
+}
